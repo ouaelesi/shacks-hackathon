@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Verification",
+  "version": "1.0",
+  "description": "Verifie si l'information est securitaire",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "http://localhost:3000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "images/blackbook.png",
+    "default_title": "Choix d'action"
+  }
+}

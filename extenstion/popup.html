@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu déroulant</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <h2>Vérification de données</h2>
+
+  <label for="menu1">Choix principal :</label>
+  <select id="menu1">
+    <option value="">-- Sélectionne une option --</option>
+    <option value="option1">Vérification</option>
+    <option value="option2">Ajout d'une fraude</option>
+  </select>
+
+  <label for="menu2">Catégorie :</label>
+  <select id="menu2">
+    <option value="">-- Choisir --</option>
+    <option value="a">URL</option>
+    <option value="b">Numéro de téléphone</option>
+    <option value="c">Réseaux sociaux</option>
+    <option value="d">Email</option>
+    <option value="e">Autre</option>
+  </select>
+
+  <label for="menu3">Réseaux sociaux :</label>
+  <select id="menu3">
+    <option value="">-- Sélectionne la catégorie d'abord --</option>
+  </select>
+
+  <label for="info">Informations :</label>
+  <input type="text" id="info" placeholder="Entrez l'information ici" />
+
+  <label for="raison">Raison de l'ajout:</label>
+  <input type="text" id="raison" placeholder="Entrez la raison ici" />
+
+  <button id="valider">Valider</button>
+
+  <!-- zone pour afficher le résultat de l’API -->
+  <label for="resultats">Résultats :</label>
+  <pre id="resultats" style="white-space: pre-wrap; border: 1px solid #ccc; padding: 8px;"></pre>
+
+  <script src="popup.js"></script>
+</body>
+</html>
